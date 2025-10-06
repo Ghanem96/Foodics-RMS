@@ -73,10 +73,6 @@ onMounted(() => {
                 alt="Foodics Logo" 
                 class="h-10"
               />
-              <div class="h-8 w-px bg-gray-300"></div>
-              <h1 class="text-3xl font-bold text-gray-900">
-                Branches Management
-              </h1>
             </div>
             <p class="text-gray-600 mt-1">Manage restaurant branches and reservation settings</p>
           </div>
